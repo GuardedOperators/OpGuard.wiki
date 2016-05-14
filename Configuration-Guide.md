@@ -67,3 +67,5 @@ Only mess with this section if you know what you're doing.
 ### Verified Section
 
 OpGuard stores verified op users here. This section, like the password section, should **not** be modified manually. All updates to the verified section are done automatically by OpGuard.
+
+Another important thing to note is that this section **will not** update in-game upon using `/opguard reload`.
