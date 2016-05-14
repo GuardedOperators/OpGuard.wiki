@@ -1,5 +1,3 @@
-# OpGuard Configuration Guide
-
 The config file can be found with the following path: `/plugins/OpGuard/config.yml`
 
 OpGuard will save data to the config every minute (time configurable) if new data is added in-game. Keep this in mind while editing the config to avoid data loss. 
