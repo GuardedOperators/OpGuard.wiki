@@ -36,15 +36,15 @@ OpGuard will save data to the config every minute (time configurable) if new dat
 
 | Option                           | Description                      |
 |----------------------------------|----------------------------------|
-| status | Recieve notifications about OpGuard's status. |
+| status | Receive notifications about OpGuard's status. |
 | | **Default Value:** `true` |
-| plugin-attempt | Recieve notifications about op attempts from other plugins. |
+| plugin-attempt | Receive notifications about op attempts from other plugins. |
 | | **Default Value:** `true` |
-| console-attempt | Recieve notifications about op attempts from the console. |
+| console-attempt | Receive notifications about op attempts from the console. |
 | | **Default Value:** `true` |
-| player-attempt | Recieve notifications about op attempts from online players. |
+| player-attempt | Receive notifications about op attempts from online players. |
 | | **Default Value:** `true` |
-| security-risk | Recieve security warnings if OpGuard's password isn't set. |
+| security-risk | Receive security warnings if OpGuard's password isn't set. |
 | | **Default Value:** `true` |
 
 ### Punish Section
@@ -69,7 +69,7 @@ OpGuard will save data to the config every minute (time configurable) if new dat
 
 ### Password Section
 
-This section shoult **not** be modified manually, but rather with in-game commands. This is where OpGuard stores information about its password; changing even a single character could render the password unusable (assuming it's set).
+This section should **not** be modified manually, but rather with in-game commands. This is where OpGuard stores information about its password; changing even a single character could render the password unusable (assuming it's set).
 
 Only mess with this section if you know what you're doing.
 
